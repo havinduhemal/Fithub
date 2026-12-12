@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1d2228"
+    android:orientation="vertical"
+    android:padding="30dp"
+    tools:context=".Login">
+
+
+    <ImageView
+        android:id="@+id/logo_Image"
+        android:layout_width="wrap_content"
+        android:layout_height="150dp"
+        android:layout_marginTop="20dp"
+        android:transitionName="logo_image"
+        app:srcCompat="@drawable/logo" />
+
+    <TextView
+        android:id="@+id/logo_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:fontFamily="sans-serif-black"
+        android:gravity="center"
+        android:text="WELCOME BACK TO FITNESS"
+        android:textColor="#FFFFFF"
+        android:textSize="40sp"
+        android:transitionName="logo_text" />
+
+    <EditText
+        android:id="@+id/loginUsername"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColor="#FFFFFF"
+        android:textColorHighlight="#FFFFFF"
+        android:textColorHint="@color/white"
+        android:layout_marginTop="16dp"
+        android:hint="Username"/>
+
+
+    <EditText
+        android:id="@+id/loginPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColorHint="@color/white"
+        android:textColor="#FFFFFF"
+        android:textColorHighlight="#FFFFFF"
+        android:layout_marginTop="16dp"
+        android:hint="Password"/>
+
+
+    <Button
+        android:id="@+id/loginButton"
+        android:layout_width="291dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="5dp"
+        android:background="@drawable/round_btn"
+        android:contextClickable="true"
+        android:onClick="loginButton"
+        android:text="Log In"
+        android:layout_gravity="center"
+        android:textColor="#000000"
+        android:textColorLink="#FFFFFF"
+        />
+
+    <LinearLayout
+        android:id="@+id/linearLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:textAlignment="center"
+        app:layout_constraintEnd_toEndOf="@+id/loginButton"
+        app:layout_constraintStart_toStartOf="@+id/loginButton"
+        app:layout_constraintTop_toBottomOf="@+id/loginButton">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Gon't have an account"
+            android:textColor="#858585" />
+
+        <TextView
+            android:id="@+id/TextViweSignup"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SignUp"
+            android:textColor="@color/Yellow" />
+    </LinearLayout>
+
+
+</LinearLayout>
+
+

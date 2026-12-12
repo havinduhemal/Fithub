@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".SignUp"
+    android:orientation="vertical"
+    android:background="#1d2228"
+    android:padding="30dp"
+    >
+
+
+    <ImageView
+        android:id="@+id/logo_Image"
+        android:layout_width="wrap_content"
+        android:layout_height="121dp"
+        android:transitionName="logo_image"
+        app:srcCompat="@drawable/logo" />
+
+
+    <TextView
+        android:id="@+id/logo_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-black"
+        android:gravity="center"
+        android:text="SIGN UP &amp; GET FREE COURSES"
+        android:textColor="#FFFFFF"
+        android:textSize="30sp"
+        android:transitionName="logo_text" />
+
+<EditText
+    android:id="@+id/registerUsername"
+    android:layout_width="match_parent"
+    android:textColor="#FFFFFF"
+    android:textColorHighlight="#FFFFFF"
+    android:layout_height="wrap_content"
+    android:textColorHint="@color/white"
+
+    android:layout_marginTop="16dp"
+    android:hint="Username"/>
+
+    <EditText
+        android:id="@+id/registerPassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColorHint="@color/white"
+        android:textColor="#FFFFFF"
+        android:textColorHighlight="#FFFFFF"
+        android:layout_marginTop="16dp"
+        android:hint="Password"/>
+
+    <EditText
+        android:id="@+id/registerRePassword"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textColorHint="@color/white"
+        android:textColor="#FFFFFF"
+        android:textColorHighlight="#FFFFFF"
+        android:layout_marginTop="16dp"
+        android:hint="Retype Password"/>
+
+    <Button
+        android:id="@+id/registerBtn"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:layout_marginBottom="5dp"
+        android:background="@drawable/round_btn"
+        android:contextClickable="true"
+        android:text="Sign Up"
+        android:textColor="#000000"
+        android:textColorLink="#FFFFFF" />
+
+    <Button
+        android:id="@+id/alreadyHaveAccount"
+        android:layout_width="match_parent"
+        android:layout_height="31dp"
+        android:layout_marginTop="40dp"
+        android:layout_marginBottom="5dp"
+        android:background="#00404743"
+        android:contextClickable="true"
+        android:text="ALREADY HAVE AN ACCOUNT? LOGIN"
+        android:textColor="#fff"
+        android:textColorLink="#FFFFFF" />
+
+
+</LinearLayout>

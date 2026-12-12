@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Fithub</string>
+    <string name="logout" />
+
+    <style name="roundimage">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">200%</item>
+        <item name="color">@color/white</item>
+    </style>
+
+    <string name="app_name1">Navigation Drawer</string>
+    <string name="open">Open Navigation Drawer</string>
+    <string name="close">Close Navigation Drawer</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+
+    <string name="app_name2">GoogleMap</string>
+    <string name="title_activity_maps">MapsActivity</string>
+    <string name="my_api_key">YOUR_MAPS_API_KEY</string>
+</resources>
